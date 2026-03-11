@@ -1,0 +1,1 @@
+# teplicke_novinky
